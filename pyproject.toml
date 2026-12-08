@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "task-priority-manager"
+version = "0.1.0"
+description = "Eisenhower-matrix task prioritisation: quadrant classification, urgency scoring, dependency-aware daily planning and completion stats. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+keywords = ["productivity", "eisenhower-matrix", "task-management", "scheduling"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Office/Business :: Scheduling",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
